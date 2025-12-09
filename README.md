@@ -1,4 +1,4 @@
-# Moleville, Kardium Inc.
+# Moleville
 ## By Eunice Nwaobi
 ###  Assumptions you have made (if any)
 - I assumed that the directions were N, W, S, & E. This means that whether the routes went in-between any two directions was irrelevant to my solution. It also means I was approximating the compass directions. 
@@ -10,11 +10,3 @@
 
 ### Explain how you verified your solution.
 - I had up to *(10) additional test cases that can be referred to in the **TestMolevilleGuide.cpp** page. I applied use/edge case testing and additional print statements to debug and troubleshoot my code.
-
-### A list of any enhancements you would make if you had more time.
-- I would make adjustments to the runtime, techniques, and speed of my solution.
-- I would employ more advanced computational algorithms, if given time.
-- I would finish and tidy up the code and comments.
-- I would also test my null cases more thoroughly.
-- For the Dijkstra's algorithm, additional sources supplemented its implementation. I would have liked more time for that.
-
